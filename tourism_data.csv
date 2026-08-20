@@ -1,0 +1,337 @@
+date,destination,state,region,tourism_category,tourist_visitors,domestic_visitors,international_visitors,search_interest,weather_score
+2025-01-01,Agra,Uttar Pradesh,North,Heritage,788766,561814,226952,81,7.7
+2025-02-01,Agra,Uttar Pradesh,North,Heritage,645614,434976,210638,66,7.8
+2025-03-01,Agra,Uttar Pradesh,North,Heritage,456729,324390,132339,50,5.5
+2025-04-01,Agra,Uttar Pradesh,North,Heritage,286223,199853,86370,29,4.5
+2025-05-01,Agra,Uttar Pradesh,North,Heritage,181219,119595,61624,21,3.9
+2025-06-01,Agra,Uttar Pradesh,North,Heritage,181965,128567,53398,17,4.5
+2025-07-01,Agra,Uttar Pradesh,North,Heritage,227609,155524,72085,31,5.2
+2025-08-01,Agra,Uttar Pradesh,North,Heritage,227217,165087,62130,33,4.8
+2025-09-01,Agra,Uttar Pradesh,North,Heritage,276173,193482,82691,33,5.0
+2025-10-01,Agra,Uttar Pradesh,North,Heritage,492937,351526,141411,60,6.2
+2025-11-01,Agra,Uttar Pradesh,North,Heritage,667866,465801,202065,80,8.1
+2025-12-01,Agra,Uttar Pradesh,North,Heritage,688712,464057,224655,100,7.2
+2025-01-01,Amritsar,Punjab,North,Pilgrimage,479107,451592,27515,91,7.7
+2025-02-01,Amritsar,Punjab,North,Pilgrimage,366831,346035,20796,68,6.1
+2025-03-01,Amritsar,Punjab,North,Pilgrimage,296059,278984,17075,53,5.8
+2025-04-01,Amritsar,Punjab,North,Pilgrimage,249740,235444,14296,43,5.7
+2025-05-01,Amritsar,Punjab,North,Pilgrimage,230097,215810,14287,38,4.5
+2025-06-01,Amritsar,Punjab,North,Pilgrimage,219394,207308,12086,37,3.8
+2025-07-01,Amritsar,Punjab,North,Pilgrimage,248383,232709,15674,42,5.5
+2025-08-01,Amritsar,Punjab,North,Pilgrimage,259358,245620,13738,50,5.7
+2025-09-01,Amritsar,Punjab,North,Pilgrimage,328111,309148,18963,59,5.7
+2025-10-01,Amritsar,Punjab,North,Pilgrimage,423682,396465,27217,81,6.6
+2025-11-01,Amritsar,Punjab,North,Pilgrimage,520424,485752,34672,83,8.2
+2025-12-01,Amritsar,Punjab,North,Pilgrimage,405314,380489,24825,68,6.6
+2025-01-01,Andaman,Andaman and Nicobar Islands,East,Beach,208356,185305,23051,83,8.0
+2025-02-01,Andaman,Andaman and Nicobar Islands,East,Beach,188236,167244,20992,72,8.1
+2025-03-01,Andaman,Andaman and Nicobar Islands,East,Beach,161707,147388,14319,66,6.6
+2025-04-01,Andaman,Andaman and Nicobar Islands,East,Beach,126096,114145,11951,47,5.2
+2025-05-01,Andaman,Andaman and Nicobar Islands,East,Beach,66126,60796,5330,24,5.1
+2025-06-01,Andaman,Andaman and Nicobar Islands,East,Beach,55909,50128,5781,20,4.5
+2025-07-01,Andaman,Andaman and Nicobar Islands,East,Beach,53991,49093,4898,24,4.9
+2025-08-01,Andaman,Andaman and Nicobar Islands,East,Beach,53463,48106,5357,22,3.7
+2025-09-01,Andaman,Andaman and Nicobar Islands,East,Beach,66749,60439,6310,25,4.7
+2025-10-01,Andaman,Andaman and Nicobar Islands,East,Beach,116736,104464,12272,41,5.9
+2025-11-01,Andaman,Andaman and Nicobar Islands,East,Beach,186551,166516,20035,71,6.9
+2025-12-01,Andaman,Andaman and Nicobar Islands,East,Beach,222786,199807,22979,94,8.3
+2025-01-01,Ayodhya,Uttar Pradesh,North,Pilgrimage,318313,312740,5573,84,7.9
+2025-02-01,Ayodhya,Uttar Pradesh,North,Pilgrimage,210275,205944,4331,66,5.6
+2025-03-01,Ayodhya,Uttar Pradesh,North,Pilgrimage,225805,221138,4667,51,5.6
+2025-04-01,Ayodhya,Uttar Pradesh,North,Pilgrimage,172220,168755,3465,45,4.5
+2025-05-01,Ayodhya,Uttar Pradesh,North,Pilgrimage,148120,145493,2627,38,4.1
+2025-06-01,Ayodhya,Uttar Pradesh,North,Pilgrimage,142134,139011,3123,41,4.7
+2025-07-01,Ayodhya,Uttar Pradesh,North,Pilgrimage,159742,156629,3113,48,4.9
+2025-08-01,Ayodhya,Uttar Pradesh,North,Pilgrimage,208725,204420,4305,50,5.2
+2025-09-01,Ayodhya,Uttar Pradesh,North,Pilgrimage,211261,207088,4173,58,6.0
+2025-10-01,Ayodhya,Uttar Pradesh,North,Pilgrimage,283601,278534,5067,65,7.4
+2025-11-01,Ayodhya,Uttar Pradesh,North,Pilgrimage,319317,314031,5286,90,9.0
+2025-12-01,Ayodhya,Uttar Pradesh,North,Pilgrimage,272925,267101,5824,71,6.8
+2025-01-01,Coorg,Karnataka,South,Hill Station,97122,92618,4504,34,3.8
+2025-02-01,Coorg,Karnataka,South,Hill Station,95714,91392,4322,31,4.5
+2025-03-01,Coorg,Karnataka,South,Hill Station,123044,117082,5962,47,4.9
+2025-04-01,Coorg,Karnataka,South,Hill Station,199220,190160,9060,68,7.0
+2025-05-01,Coorg,Karnataka,South,Hill Station,241747,230431,11316,97,7.9
+2025-06-01,Coorg,Karnataka,South,Hill Station,260275,247891,12384,88,7.6
+2025-07-01,Coorg,Karnataka,South,Hill Station,151567,143835,7732,50,5.3
+2025-08-01,Coorg,Karnataka,South,Hill Station,140840,134042,6798,51,5.3
+2025-09-01,Coorg,Karnataka,South,Hill Station,162086,152637,9449,58,5.6
+2025-10-01,Coorg,Karnataka,South,Hill Station,168648,160491,8157,46,5.4
+2025-11-01,Coorg,Karnataka,South,Hill Station,102571,97587,4984,38,5.5
+2025-12-01,Coorg,Karnataka,South,Hill Station,146118,138941,7177,52,4.6
+2025-01-01,Darjeeling,West Bengal,East,Hill Station,102037,92691,9346,34,4.3
+2025-02-01,Darjeeling,West Bengal,East,Hill Station,107988,98677,9311,34,3.9
+2025-03-01,Darjeeling,West Bengal,East,Hill Station,135419,124800,10619,43,5.4
+2025-04-01,Darjeeling,West Bengal,East,Hill Station,211679,196554,15125,68,6.7
+2025-05-01,Darjeeling,West Bengal,East,Hill Station,304994,278485,26509,99,8.2
+2025-06-01,Darjeeling,West Bengal,East,Hill Station,279115,259753,19362,91,7.8
+2025-07-01,Darjeeling,West Bengal,East,Hill Station,159424,147973,11451,45,5.9
+2025-08-01,Darjeeling,West Bengal,East,Hill Station,157219,143956,13263,49,5.5
+2025-09-01,Darjeeling,West Bengal,East,Hill Station,182388,168400,13988,55,5.6
+2025-10-01,Darjeeling,West Bengal,East,Hill Station,171578,158192,13386,55,5.6
+2025-11-01,Darjeeling,West Bengal,East,Hill Station,129422,119810,9612,37,4.6
+2025-12-01,Darjeeling,West Bengal,East,Hill Station,167755,154124,13631,53,4.9
+2025-01-01,Delhi,Delhi,North,Cultural,780771,629257,151514,63,6.8
+2025-02-01,Delhi,Delhi,North,Cultural,637466,492101,145365,65,6.8
+2025-03-01,Delhi,Delhi,North,Cultural,629809,515225,114584,52,6.0
+2025-04-01,Delhi,Delhi,North,Cultural,461162,363669,97493,43,4.8
+2025-05-01,Delhi,Delhi,North,Cultural,440661,349397,91264,37,5.0
+2025-06-01,Delhi,Delhi,North,Cultural,406227,320979,85248,40,4.4
+2025-07-01,Delhi,Delhi,North,Cultural,495161,406041,89120,47,4.9
+2025-08-01,Delhi,Delhi,North,Cultural,476521,373219,103302,41,4.4
+2025-09-01,Delhi,Delhi,North,Cultural,510543,403485,107058,44,6.1
+2025-10-01,Delhi,Delhi,North,Cultural,608136,470002,138134,61,6.2
+2025-11-01,Delhi,Delhi,North,Cultural,773554,613904,159650,71,7.6
+2025-12-01,Delhi,Delhi,North,Cultural,919703,733551,186152,80,8.0
+2025-01-01,Gangtok,Sikkim,Northeast,Hill Station,75901,70210,5691,33,4.9
+2025-02-01,Gangtok,Sikkim,Northeast,Hill Station,73254,67549,5705,39,4.4
+2025-03-01,Gangtok,Sikkim,Northeast,Hill Station,97995,90338,7657,49,4.9
+2025-04-01,Gangtok,Sikkim,Northeast,Hill Station,147163,137094,10069,58,6.0
+2025-05-01,Gangtok,Sikkim,Northeast,Hill Station,202897,189567,13330,93,8.1
+2025-06-01,Gangtok,Sikkim,Northeast,Hill Station,213954,200174,13780,94,7.6
+2025-07-01,Gangtok,Sikkim,Northeast,Hill Station,112249,103968,8281,45,5.6
+2025-08-01,Gangtok,Sikkim,Northeast,Hill Station,113342,105096,8246,50,6.4
+2025-09-01,Gangtok,Sikkim,Northeast,Hill Station,121412,113275,8137,52,5.6
+2025-10-01,Gangtok,Sikkim,Northeast,Hill Station,121414,112107,9307,61,5.5
+2025-11-01,Gangtok,Sikkim,Northeast,Hill Station,84222,78105,6117,36,5.1
+2025-12-01,Gangtok,Sikkim,Northeast,Hill Station,113527,106544,6983,55,6.2
+2025-01-01,Goa,Goa,West,Beach,785166,591046,194120,92,8.1
+2025-02-01,Goa,Goa,West,Beach,712413,537646,174767,92,7.6
+2025-03-01,Goa,Goa,West,Beach,516845,382026,134819,58,6.1
+2025-04-01,Goa,Goa,West,Beach,339658,267741,71917,33,5.0
+2025-05-01,Goa,Goa,West,Beach,229061,170357,58704,25,4.2
+2025-06-01,Goa,Goa,West,Beach,204663,154422,50241,22,3.9
+2025-07-01,Goa,Goa,West,Beach,187296,140057,47239,19,4.7
+2025-08-01,Goa,Goa,West,Beach,186810,141198,45612,20,5.2
+2025-09-01,Goa,Goa,West,Beach,239854,184965,54889,29,4.3
+2025-10-01,Goa,Goa,West,Beach,387609,305899,81710,39,5.6
+2025-11-01,Goa,Goa,West,Beach,694331,518369,175962,76,6.9
+2025-12-01,Goa,Goa,West,Beach,806515,616498,190017,95,8.4
+2025-01-01,Jaipur,Rajasthan,North,Heritage,680954,541919,139035,88,7.6
+2025-02-01,Jaipur,Rajasthan,North,Heritage,550549,444145,106404,74,6.9
+2025-03-01,Jaipur,Rajasthan,North,Heritage,416951,330866,86085,63,6.2
+2025-04-01,Jaipur,Rajasthan,North,Heritage,254920,204240,50680,27,5.0
+2025-05-01,Jaipur,Rajasthan,North,Heritage,168455,128125,40330,21,4.6
+2025-06-01,Jaipur,Rajasthan,North,Heritage,167737,137327,30410,24,4.8
+2025-07-01,Jaipur,Rajasthan,North,Heritage,217475,177145,40330,30,4.2
+2025-08-01,Jaipur,Rajasthan,North,Heritage,215545,164882,50663,25,4.5
+2025-09-01,Jaipur,Rajasthan,North,Heritage,253130,204544,48586,28,5.1
+2025-10-01,Jaipur,Rajasthan,North,Heritage,439914,348598,91316,56,7.0
+2025-11-01,Jaipur,Rajasthan,North,Heritage,607794,489368,118426,87,7.0
+2025-12-01,Jaipur,Rajasthan,North,Heritage,721308,561961,159347,81,8.1
+2025-01-01,Kerala,Kerala,South,Backwaters,591093,495381,95712,96,8.5
+2025-02-01,Kerala,Kerala,South,Backwaters,563095,477158,85937,76,7.4
+2025-03-01,Kerala,Kerala,South,Backwaters,338612,276497,62115,60,5.7
+2025-04-01,Kerala,Kerala,South,Backwaters,199348,163998,35350,32,5.3
+2025-05-01,Kerala,Kerala,South,Backwaters,167085,141634,25451,27,4.5
+2025-06-01,Kerala,Kerala,South,Backwaters,176354,146732,29622,25,4.4
+2025-07-01,Kerala,Kerala,South,Backwaters,217169,180992,36177,34,4.3
+2025-08-01,Kerala,Kerala,South,Backwaters,201088,165626,35462,33,4.5
+2025-09-01,Kerala,Kerala,South,Backwaters,269590,226057,43533,42,5.1
+2025-10-01,Kerala,Kerala,South,Backwaters,393384,321604,71780,53,6.2
+2025-11-01,Kerala,Kerala,South,Backwaters,555682,457039,98643,76,7.5
+2025-12-01,Kerala,Kerala,South,Backwaters,678863,585528,93335,89,7.2
+2025-01-01,Khajuraho,Madhya Pradesh,Central,Heritage,127427,95525,31902,99,8.1
+2025-02-01,Khajuraho,Madhya Pradesh,Central,Heritage,111245,74484,36761,83,7.1
+2025-03-01,Khajuraho,Madhya Pradesh,Central,Heritage,72777,48665,24112,48,5.5
+2025-04-01,Khajuraho,Madhya Pradesh,Central,Heritage,51463,34241,17222,36,5.3
+2025-05-01,Khajuraho,Madhya Pradesh,Central,Heritage,33677,23604,10073,23,4.6
+2025-06-01,Khajuraho,Madhya Pradesh,Central,Heritage,32953,23773,9180,20,4.4
+2025-07-01,Khajuraho,Madhya Pradesh,Central,Heritage,37876,27355,10521,25,4.3
+2025-08-01,Khajuraho,Madhya Pradesh,Central,Heritage,41331,28470,12861,29,4.1
+2025-09-01,Khajuraho,Madhya Pradesh,Central,Heritage,47008,32856,14152,30,4.9
+2025-10-01,Khajuraho,Madhya Pradesh,Central,Heritage,92432,68556,23876,61,5.9
+2025-11-01,Khajuraho,Madhya Pradesh,Central,Heritage,119671,85306,34365,71,7.6
+2025-12-01,Khajuraho,Madhya Pradesh,Central,Heritage,139276,98556,40720,95,8.5
+2025-01-01,Konark,Odisha,East,Heritage,148029,116582,31447,88,7.9
+2025-02-01,Konark,Odisha,East,Heritage,129083,100593,28490,72,6.9
+2025-03-01,Konark,Odisha,East,Heritage,86193,64577,21616,49,5.8
+2025-04-01,Konark,Odisha,East,Heritage,53415,40823,12592,32,5.5
+2025-05-01,Konark,Odisha,East,Heritage,35684,27659,8025,20,5.4
+2025-06-01,Konark,Odisha,East,Heritage,34833,26980,7853,23,4.7
+2025-07-01,Konark,Odisha,East,Heritage,45616,35685,9931,27,4.7
+2025-08-01,Konark,Odisha,East,Heritage,47995,35569,12426,26,4.2
+2025-09-01,Konark,Odisha,East,Heritage,54980,40389,14591,30,5.7
+2025-10-01,Konark,Odisha,East,Heritage,108840,85956,22884,63,7.0
+2025-11-01,Konark,Odisha,East,Heritage,135645,106290,29355,78,7.1
+2025-12-01,Konark,Odisha,East,Heritage,151830,121699,30131,93,7.7
+2025-01-01,Leh,Ladakh,North,Adventure,9147,7365,1782,5,4.3
+2025-02-01,Leh,Ladakh,North,Adventure,9148,7283,1865,5,4.3
+2025-03-01,Leh,Ladakh,North,Adventure,18597,14809,3788,9,4.1
+2025-04-01,Leh,Ladakh,North,Adventure,36771,29543,7228,22,5.7
+2025-05-01,Leh,Ladakh,North,Adventure,138133,110860,27273,76,6.6
+2025-06-01,Leh,Ladakh,North,Adventure,180349,145113,35236,100,7.7
+2025-07-01,Leh,Ladakh,North,Adventure,174996,135706,39290,98,8.0
+2025-08-01,Leh,Ladakh,North,Adventure,156720,126383,30337,89,7.4
+2025-09-01,Leh,Ladakh,North,Adventure,114501,93017,21484,66,6.8
+2025-10-01,Leh,Ladakh,North,Adventure,40481,31764,8717,25,4.8
+2025-11-01,Leh,Ladakh,North,Adventure,9872,7869,2003,6,4.2
+2025-12-01,Leh,Ladakh,North,Adventure,9141,7401,1740,5,4.3
+2025-01-01,Manali,Himachal Pradesh,North,Hill Station,438181,414511,23670,78,7.7
+2025-02-01,Manali,Himachal Pradesh,North,Hill Station,357204,335509,21695,66,6.0
+2025-03-01,Manali,Himachal Pradesh,North,Hill Station,251992,236195,15797,47,4.9
+2025-04-01,Manali,Himachal Pradesh,North,Hill Station,261703,247179,14524,51,5.2
+2025-05-01,Manali,Himachal Pradesh,North,Hill Station,444058,409203,34855,80,8.0
+2025-06-01,Manali,Himachal Pradesh,North,Hill Station,484962,454348,30614,80,8.3
+2025-07-01,Manali,Himachal Pradesh,North,Hill Station,239375,225285,14090,42,4.5
+2025-08-01,Manali,Himachal Pradesh,North,Hill Station,273831,259856,13975,46,3.9
+2025-09-01,Manali,Himachal Pradesh,North,Hill Station,273074,255263,17811,49,4.6
+2025-10-01,Manali,Himachal Pradesh,North,Hill Station,270019,252938,17081,46,5.1
+2025-11-01,Manali,Himachal Pradesh,North,Hill Station,248508,234375,14133,51,4.8
+2025-12-01,Manali,Himachal Pradesh,North,Hill Station,422623,396888,25735,78,8.3
+2025-01-01,Mumbai,Maharashtra,West,Cultural,738083,642518,95565,63,7.4
+2025-02-01,Mumbai,Maharashtra,West,Cultural,620736,528997,91739,60,6.4
+2025-03-01,Mumbai,Maharashtra,West,Cultural,546398,469542,76856,55,5.4
+2025-04-01,Mumbai,Maharashtra,West,Cultural,456230,397117,59113,47,5.1
+2025-05-01,Mumbai,Maharashtra,West,Cultural,396516,332363,64153,43,4.9
+2025-06-01,Mumbai,Maharashtra,West,Cultural,359526,311118,48408,36,4.5
+2025-07-01,Mumbai,Maharashtra,West,Cultural,458436,393664,64772,44,4.6
+2025-08-01,Mumbai,Maharashtra,West,Cultural,435671,377675,57996,40,4.4
+2025-09-01,Mumbai,Maharashtra,West,Cultural,481867,403495,78372,45,6.4
+2025-10-01,Mumbai,Maharashtra,West,Cultural,629674,533827,95847,56,6.5
+2025-11-01,Mumbai,Maharashtra,West,Cultural,709142,601733,107409,86,7.1
+2025-12-01,Mumbai,Maharashtra,West,Cultural,883442,758381,125061,82,8.7
+2025-01-01,Munnar,Kerala,South,Hill Station,112617,95946,16671,36,4.5
+2025-02-01,Munnar,Kerala,South,Hill Station,122354,107116,15238,28,4.5
+2025-03-01,Munnar,Kerala,South,Hill Station,154627,133036,21591,36,5.1
+2025-04-01,Munnar,Kerala,South,Hill Station,214616,182961,31655,67,6.0
+2025-05-01,Munnar,Kerala,South,Hill Station,315530,275099,40431,93,8.4
+2025-06-01,Munnar,Kerala,South,Hill Station,290515,248203,42312,84,7.4
+2025-07-01,Munnar,Kerala,South,Hill Station,170176,148325,21851,47,5.0
+2025-08-01,Munnar,Kerala,South,Hill Station,186118,159988,26130,46,5.5
+2025-09-01,Munnar,Kerala,South,Hill Station,189039,163042,25997,57,6.1
+2025-10-01,Munnar,Kerala,South,Hill Station,185464,160696,24768,53,4.9
+2025-11-01,Munnar,Kerala,South,Hill Station,123931,104684,19247,43,4.7
+2025-12-01,Munnar,Kerala,South,Hill Station,175436,150264,25172,61,5.9
+2025-01-01,Mysore,Karnataka,South,Heritage,327622,298954,28668,91,7.6
+2025-02-01,Mysore,Karnataka,South,Heritage,296966,278623,18343,84,6.5
+2025-03-01,Mysore,Karnataka,South,Heritage,201656,186969,14687,49,6.6
+2025-04-01,Mysore,Karnataka,South,Heritage,120411,110512,9899,32,5.2
+2025-05-01,Mysore,Karnataka,South,Heritage,82283,76376,5907,23,4.3
+2025-06-01,Mysore,Karnataka,South,Heritage,76256,70365,5891,24,4.8
+2025-07-01,Mysore,Karnataka,South,Heritage,100891,93046,7845,26,5.6
+2025-08-01,Mysore,Karnataka,South,Heritage,104261,95634,8627,29,4.9
+2025-09-01,Mysore,Karnataka,South,Heritage,121566,111994,9572,32,5.0
+2025-10-01,Mysore,Karnataka,South,Heritage,232883,214175,18708,64,6.4
+2025-11-01,Mysore,Karnataka,South,Heritage,308588,287848,20740,88,7.6
+2025-12-01,Mysore,Karnataka,South,Heritage,364151,341769,22382,100,7.9
+2025-01-01,Ooty,Tamil Nadu,South,Hill Station,125274,118333,6941,28,4.6
+2025-02-01,Ooty,Tamil Nadu,South,Hill Station,121711,115240,6471,31,4.1
+2025-03-01,Ooty,Tamil Nadu,South,Hill Station,180754,169144,11610,43,5.7
+2025-04-01,Ooty,Tamil Nadu,South,Hill Station,252877,238750,14127,74,6.6
+2025-05-01,Ooty,Tamil Nadu,South,Hill Station,340336,320227,20109,86,7.4
+2025-06-01,Ooty,Tamil Nadu,South,Hill Station,350003,325795,24208,78,7.9
+2025-07-01,Ooty,Tamil Nadu,South,Hill Station,183466,172888,10578,47,5.1
+2025-08-01,Ooty,Tamil Nadu,South,Hill Station,189412,178803,10609,50,5.4
+2025-09-01,Ooty,Tamil Nadu,South,Hill Station,207741,196182,11559,52,6.1
+2025-10-01,Ooty,Tamil Nadu,South,Hill Station,214733,202857,11876,55,6.1
+2025-11-01,Ooty,Tamil Nadu,South,Hill Station,135956,127445,8511,36,5.0
+2025-12-01,Ooty,Tamil Nadu,South,Hill Station,182508,173139,9369,43,5.5
+2025-01-01,Pondicherry,Puducherry,South,Beach,243569,216773,26796,92,7.1
+2025-02-01,Pondicherry,Puducherry,South,Beach,211394,182143,29251,81,7.3
+2025-03-01,Pondicherry,Puducherry,South,Beach,165744,145067,20677,61,6.4
+2025-04-01,Pondicherry,Puducherry,South,Beach,112477,99042,13435,39,5.7
+2025-05-01,Pondicherry,Puducherry,South,Beach,76106,66107,9999,28,4.3
+2025-06-01,Pondicherry,Puducherry,South,Beach,62263,55477,6786,22,4.2
+2025-07-01,Pondicherry,Puducherry,South,Beach,57832,50710,7122,22,4.7
+2025-08-01,Pondicherry,Puducherry,South,Beach,62211,54475,7736,21,4.9
+2025-09-01,Pondicherry,Puducherry,South,Beach,76380,68115,8265,28,5.0
+2025-10-01,Pondicherry,Puducherry,South,Beach,114446,99202,15244,43,5.6
+2025-11-01,Pondicherry,Puducherry,South,Beach,201418,177218,24200,70,6.4
+2025-12-01,Pondicherry,Puducherry,South,Beach,279727,248435,31292,91,7.1
+2025-01-01,Puri,Odisha,East,Pilgrimage,396030,385825,10205,84,7.5
+2025-02-01,Puri,Odisha,East,Pilgrimage,277288,268563,8725,65,6.4
+2025-03-01,Puri,Odisha,East,Pilgrimage,250181,242862,7319,56,6.1
+2025-04-01,Puri,Odisha,East,Pilgrimage,203514,197500,6014,40,4.4
+2025-05-01,Puri,Odisha,East,Pilgrimage,188654,182381,6273,38,4.9
+2025-06-01,Puri,Odisha,East,Pilgrimage,184961,179699,5262,39,5.1
+2025-07-01,Puri,Odisha,East,Pilgrimage,207664,200655,7009,34,5.2
+2025-08-01,Puri,Odisha,East,Pilgrimage,234916,228038,6878,49,4.5
+2025-09-01,Puri,Odisha,East,Pilgrimage,257429,249486,7943,61,5.5
+2025-10-01,Puri,Odisha,East,Pilgrimage,350756,340656,10100,82,7.4
+2025-11-01,Puri,Odisha,East,Pilgrimage,406082,393400,12682,88,8.4
+2025-12-01,Puri,Odisha,East,Pilgrimage,327321,317759,9562,69,6.2
+2025-01-01,Rishikesh,Uttarakhand,North,Adventure,186570,167660,18910,49,6.1
+2025-02-01,Rishikesh,Uttarakhand,North,Adventure,189547,172234,17313,47,6.0
+2025-03-01,Rishikesh,Uttarakhand,North,Adventure,279375,256297,23078,72,6.8
+2025-04-01,Rishikesh,Uttarakhand,North,Adventure,324036,298427,25609,78,7.9
+2025-05-01,Rishikesh,Uttarakhand,North,Adventure,307218,279714,27504,73,8.2
+2025-06-01,Rishikesh,Uttarakhand,North,Adventure,114985,106457,8528,34,4.9
+2025-07-01,Rishikesh,Uttarakhand,North,Adventure,78231,70792,7439,22,4.3
+2025-08-01,Rishikesh,Uttarakhand,North,Adventure,77275,69835,7440,23,4.5
+2025-09-01,Rishikesh,Uttarakhand,North,Adventure,177628,163011,14617,38,5.4
+2025-10-01,Rishikesh,Uttarakhand,North,Adventure,306869,278714,28155,80,7.8
+2025-11-01,Rishikesh,Uttarakhand,North,Adventure,309527,278453,31074,87,8.4
+2025-12-01,Rishikesh,Uttarakhand,North,Adventure,228977,207617,21360,63,6.7
+2025-01-01,Shillong,Meghalaya,Northeast,Hill Station,67097,64497,2600,33,4.6
+2025-02-01,Shillong,Meghalaya,Northeast,Hill Station,71044,67746,3298,32,4.2
+2025-03-01,Shillong,Meghalaya,Northeast,Hill Station,86289,83040,3249,43,5.9
+2025-04-01,Shillong,Meghalaya,Northeast,Hill Station,134785,129298,5487,65,6.9
+2025-05-01,Shillong,Meghalaya,Northeast,Hill Station,217730,209391,8339,89,8.4
+2025-06-01,Shillong,Meghalaya,Northeast,Hill Station,189646,180940,8706,92,7.5
+2025-07-01,Shillong,Meghalaya,Northeast,Hill Station,106250,101624,4626,52,5.7
+2025-08-01,Shillong,Meghalaya,Northeast,Hill Station,108468,103724,4744,54,5.7
+2025-09-01,Shillong,Meghalaya,Northeast,Hill Station,114135,109517,4618,60,5.4
+2025-10-01,Shillong,Meghalaya,Northeast,Hill Station,116907,112378,4529,55,6.3
+2025-11-01,Shillong,Meghalaya,Northeast,Hill Station,81192,77933,3259,34,5.1
+2025-12-01,Shillong,Meghalaya,Northeast,Hill Station,106506,101509,4997,48,5.5
+2025-01-01,Shimla,Himachal Pradesh,North,Hill Station,391520,372124,19396,80,7.8
+2025-02-01,Shimla,Himachal Pradesh,North,Hill Station,329203,313184,16019,63,6.2
+2025-03-01,Shimla,Himachal Pradesh,North,Hill Station,250431,237504,12927,39,4.9
+2025-04-01,Shimla,Himachal Pradesh,North,Hill Station,285924,270447,15477,43,4.8
+2025-05-01,Shimla,Himachal Pradesh,North,Hill Station,429146,408904,20242,79,7.8
+2025-06-01,Shimla,Himachal Pradesh,North,Hill Station,416855,396112,20743,61,7.6
+2025-07-01,Shimla,Himachal Pradesh,North,Hill Station,229363,219040,10323,49,3.9
+2025-08-01,Shimla,Himachal Pradesh,North,Hill Station,227405,215916,11489,49,3.9
+2025-09-01,Shimla,Himachal Pradesh,North,Hill Station,274661,260917,13744,45,5.2
+2025-10-01,Shimla,Himachal Pradesh,North,Hill Station,263337,250803,12534,49,4.8
+2025-11-01,Shimla,Himachal Pradesh,North,Hill Station,233185,220909,12276,49,4.0
+2025-12-01,Shimla,Himachal Pradesh,North,Hill Station,476754,456639,20115,81,8.2
+2025-01-01,Srinagar,Jammu and Kashmir,North,Hill Station,269363,238650,30713,75,7.3
+2025-02-01,Srinagar,Jammu and Kashmir,North,Hill Station,221953,193509,28444,67,6.2
+2025-03-01,Srinagar,Jammu and Kashmir,North,Hill Station,158153,138709,19444,46,4.8
+2025-04-01,Srinagar,Jammu and Kashmir,North,Hill Station,164620,145751,18869,52,5.2
+2025-05-01,Srinagar,Jammu and Kashmir,North,Hill Station,265749,233560,32189,84,7.3
+2025-06-01,Srinagar,Jammu and Kashmir,North,Hill Station,292016,257541,34475,81,8.4
+2025-07-01,Srinagar,Jammu and Kashmir,North,Hill Station,157645,137497,20148,48,4.5
+2025-08-01,Srinagar,Jammu and Kashmir,North,Hill Station,156664,138331,18333,45,4.4
+2025-09-01,Srinagar,Jammu and Kashmir,North,Hill Station,171746,150156,21590,46,5.8
+2025-10-01,Srinagar,Jammu and Kashmir,North,Hill Station,163258,145571,17687,54,5.3
+2025-11-01,Srinagar,Jammu and Kashmir,North,Hill Station,156268,136574,19694,43,4.1
+2025-12-01,Srinagar,Jammu and Kashmir,North,Hill Station,285972,253515,32457,88,7.9
+2025-01-01,Tirupati,Andhra Pradesh,South,Pilgrimage,609194,585393,23801,84,7.7
+2025-02-01,Tirupati,Andhra Pradesh,South,Pilgrimage,416102,398137,17965,59,5.8
+2025-03-01,Tirupati,Andhra Pradesh,South,Pilgrimage,399415,384587,14828,55,5.7
+2025-04-01,Tirupati,Andhra Pradesh,South,Pilgrimage,327245,313659,13586,43,5.2
+2025-05-01,Tirupati,Andhra Pradesh,South,Pilgrimage,290078,277958,12120,38,4.0
+2025-06-01,Tirupati,Andhra Pradesh,South,Pilgrimage,259915,249773,10142,36,4.4
+2025-07-01,Tirupati,Andhra Pradesh,South,Pilgrimage,312795,299754,13041,43,5.1
+2025-08-01,Tirupati,Andhra Pradesh,South,Pilgrimage,352018,340163,11855,45,5.2
+2025-09-01,Tirupati,Andhra Pradesh,South,Pilgrimage,368769,353311,15458,61,6.2
+2025-10-01,Tirupati,Andhra Pradesh,South,Pilgrimage,540755,516546,24209,77,7.1
+2025-11-01,Tirupati,Andhra Pradesh,South,Pilgrimage,606775,583092,23683,85,8.1
+2025-12-01,Tirupati,Andhra Pradesh,South,Pilgrimage,510663,490232,20431,73,7.3
+2025-01-01,Udaipur,Rajasthan,North,Heritage,372303,301097,71206,79,7.2
+2025-02-01,Udaipur,Rajasthan,North,Heritage,329562,268832,60730,78,7.3
+2025-03-01,Udaipur,Rajasthan,North,Heritage,222961,182083,40878,56,5.8
+2025-04-01,Udaipur,Rajasthan,North,Heritage,149586,121640,27946,29,5.3
+2025-05-01,Udaipur,Rajasthan,North,Heritage,87964,71134,16830,24,4.2
+2025-06-01,Udaipur,Rajasthan,North,Heritage,95988,78140,17848,23,5.3
+2025-07-01,Udaipur,Rajasthan,North,Heritage,113730,94494,19236,25,4.4
+2025-08-01,Udaipur,Rajasthan,North,Heritage,114600,93410,21190,28,5.1
+2025-09-01,Udaipur,Rajasthan,North,Heritage,138080,110336,27744,32,6.1
+2025-10-01,Udaipur,Rajasthan,North,Heritage,260123,216512,43611,55,6.6
+2025-11-01,Udaipur,Rajasthan,North,Heritage,341530,276544,64986,85,7.4
+2025-12-01,Udaipur,Rajasthan,North,Heritage,376100,316607,59493,90,8.3
+2025-01-01,Varanasi,Uttar Pradesh,North,Pilgrimage,500248,447139,53109,72,8.1
+2025-02-01,Varanasi,Uttar Pradesh,North,Pilgrimage,368529,332901,35628,63,7.0
+2025-03-01,Varanasi,Uttar Pradesh,North,Pilgrimage,332700,298770,33930,52,5.3
+2025-04-01,Varanasi,Uttar Pradesh,North,Pilgrimage,273864,248354,25510,44,4.7
+2025-05-01,Varanasi,Uttar Pradesh,North,Pilgrimage,235978,211751,24227,41,4.3
+2025-06-01,Varanasi,Uttar Pradesh,North,Pilgrimage,228194,207162,21032,37,4.7
+2025-07-01,Varanasi,Uttar Pradesh,North,Pilgrimage,272993,247708,25285,47,5.4
+2025-08-01,Varanasi,Uttar Pradesh,North,Pilgrimage,302525,267731,34794,46,4.8
+2025-09-01,Varanasi,Uttar Pradesh,North,Pilgrimage,303586,269594,33992,57,5.6
+2025-10-01,Varanasi,Uttar Pradesh,North,Pilgrimage,467820,425251,42569,92,7.3
+2025-11-01,Varanasi,Uttar Pradesh,North,Pilgrimage,530599,474459,56140,91,8.1
+2025-12-01,Varanasi,Uttar Pradesh,North,Pilgrimage,413739,370805,42934,82,7.4
